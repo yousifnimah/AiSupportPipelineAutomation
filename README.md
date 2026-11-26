@@ -1,4 +1,4 @@
-# AI-Powered Support Pipeline Automation
+# AI Agent for Support Automation
 
 A notebook-based LLM pipeline for analyzing Iraqi Arabic customer support conversations, classifying tickets, extracting relevant information, assigning priorities, and assisting human support teams with ticket routing and report drafting.
 
